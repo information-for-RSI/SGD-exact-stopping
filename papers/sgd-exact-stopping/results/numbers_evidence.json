@@ -1,0 +1,246 @@
+{
+ "evidence_level": {
+  "at": [
+   "on every run, $",
+   "where at",
+   "valid query by query at least",
+   "the level $"
+  ],
+  "nats": 4.605170185988092,
+  "alpha": 0.01
+ },
+ "evidence_eb_ball_least": {
+  "at": [
+   "noisiest directions, the best published certificate takes",
+   "the source's empirical-bernstein certificate takes",
+   "noisiest directions, the empirical-bernstein certificate takes",
+   "directions of forest cover, the best published certificate takes"
+  ],
+  "rounded": 153.0
+ },
+ "evidence_eb_ball_most": {
+  "at": [
+   "noisiest directions, the best published certificate takes $153$ to",
+   "the source's empirical-bernstein certificate takes $153$ to",
+   "noisiest directions, the empirical-bernstein certificate takes $153$ to",
+   "directions of forest cover, the best published certificate takes $153$ to"
+  ],
+  "rounded": 184.0
+ },
+ "evidence_ours_least": {
+  "at": [
+   "each sampled gradient, takes",
+   "nats and the new one",
+   "nats on average, the candidate-indexed one",
+   "on average and the candidate-indexed set"
+  ],
+  "rounded": 21.0
+ },
+ "evidence_ours_most": {
+  "at": [
+   "each sampled gradient, takes $21$ to",
+   "nats and the new one $21$ to",
+   "nats on average, the candidate-indexed one $21$ to",
+   "on average and the candidate-indexed set $21$ to"
+  ],
+  "rounded": 27.0
+ },
+ "evidence_ours_ball_least": {
+  "at": "and the candidate-indexed set $21$ to $27$ (",
+  "rounded": 27.0
+ },
+ "evidence_ours_ball_most": {
+  "at": "and the candidate-indexed set $21$ to $27$ ($27$ to",
+  "rounded": 33.0
+ },
+ "evidence_distances": {
+  "at": [
+   "for wrong optima",
+   "to rule out a wrong optimum"
+  ],
+  "nearest": 0.15,
+  "farthest": 0.5
+ },
+ "evidence_betting_envelope": {
+  "at": "the betting envelope takes",
+  "rounded": 2348.0
+ },
+ "evidence_betting_distance": {
+  "at": "nats at",
+  "distance": 0.5
+ },
+ "evidence_sub_gaussian_closed_form": {
+  "at": "variance of the noise, takes about",
+  "rounded": 6633.0
+ },
+ "evidence_fixed_bets_least": {
+  "at": "is the price of its fixed bets,",
+  "rounded": 10.0
+ },
+ "evidence_fixed_bets_most": {
+  "at": "is the price of its fixed bets, $10$ to",
+  "rounded": 16.0
+ },
+ "evidence_bound_time": {
+  "at": "at least half of the runs, more than",
+  "gradient_evaluations": 178944.0,
+  "gradient_evaluations_rounded_down": 170000.0
+ },
+ "evidence_bound_reading": {
+  "at": [
+   "until all candidates left lie within",
+   "with confidence",
+   "in the shaded part on at most half of the runs",
+   "on eight of the runs at the tolerance"
+  ],
+  "tolerance": 0.1,
+  "confidence": 0.9748385275870873
+ },
+ "evidence_binomial_tail": {
+  "at": "is at most $3$ with probability",
+  "probability": 0.025161472412912667
+ },
+ "evidence_stops": {
+  "at": [
+   "the candidate-indexed certificate takes",
+   "and the empirical-bernstein one"
+  ],
+  "candidate_indexed": 1231104.0,
+  "empirical_bernstein": 6461952.0
+ },
+ "evidence_stop_over_bound": {
+  "at": "the new certificate stops about",
+  "rounded": 7.0
+ },
+ "evidence_stop_over_bound_range": {
+  "at": "the candidate-indexed certificate stops",
+  "least": 6.619149696320115,
+  "most": 7.028901734104046
+ },
+ "evidence_recorded_tolerances": {
+  "at": "at the nearest recorded tolerances,",
+  "nearest_to_0.2": 0.19952623149688797,
+  "nearest_to_0.1": 0.1,
+  "nearest_to_0.05": 0.05011872336272722
+ },
+ "evidence_long_run": {
+  "at": "for the empirical-bernstein one at",
+  "tolerance": 0.05
+ },
+ "evidence_correction": {
+  "at": [
+   "moves a value by at most",
+   "standard error of at most"
+  ],
+  "largest_move": 0.012071270761493835,
+  "largest_move_rounded_up": 0.013,
+  "largest_relative_standard_error": 0.0032046925143786875,
+  "largest_relative_standard_error_rounded_up": 0.004
+ },
+ "evidence_fixed_correction": {
+  "at": [
+   "the correction changes a sum by at most",
+   "and the standard error of a value is at most",
+   "the standard error of a value is at most"
+  ],
+  "largest_move": 0.03539065608682779,
+  "largest_move_rounded_up": 0.04,
+  "largest_relative_standard_error": 0.0007402569189559288,
+  "largest_relative_standard_error_rounded_up": 0.001
+ },
+ "evidence_fixed_interval": {
+  "at": [
+   "in the two noisiest directions, with",
+   "averages drawn there, at confidence"
+  ],
+  "confidence": 0.95
+ },
+ "evidence_fixed_interval_width": {
+  "at": "from the spread over the runs, reach at most",
+  "largest_half_width": 0.02433038548945604,
+  "largest_half_width_rounded_up": 0.025
+ },
+ "evidence_closed_forms": {
+  "at": [
+   "measured values lie within",
+   "sub-gaussian certificate and within"
+  ],
+  "sub_gaussian": 0.04562666962214901,
+  "sub_gaussian_rounded_up": 0.05,
+  "empirical_bernstein": 0.1964810917905161,
+  "empirical_bernstein_rounded_up": 0.2
+ },
+ "evidence_edge_sub_gaussian": {
+  "at": "sphere of the certified radius is above",
+  "least_rounded_down": 6000.0
+ },
+ "evidence_edge_ours": {
+  "at": "nats for the sub-gaussian certificate and below",
+  "most_rounded_up": 24.0
+ },
+ "evidence_pool": {
+  "at": "from a row drawn uniformly from",
+  "rounded": 581012.0
+ },
+ "evidence_fixed_point_runs": {
+  "at": "runs at $b = 256$ of",
+  "gradient_evaluations": 5400064.0
+ },
+ "evidence_points": {
+  "at": "every run has its own",
+  "rounded": 2400.0
+ },
+ "evidence_checked_points": {
+  "at": "with $\\mathsf w_t$ over",
+  "rounded": 64.0
+ },
+ "evidence_checked_bets": {
+  "at": "move the first step below $4\\alpha$ by at most",
+  "largest_move": 0.002962962962962945,
+  "largest_move_rounded_up": 0.003
+ },
+ "evidence_every_step_to": {
+  "at": "they include every step of sgd up to",
+  "rounded": 6000.0
+ },
+ "evidence_exact_steps": {
+  "at": "the exact maximum at",
+  "rounded": 600.0
+ },
+ "evidence_fixed_exact_steps": {
+  "at": "computed exactly at every step up to",
+  "rounded": 300.0
+ },
+ "evidence_covariance_steps": {
+  "at": "and $v$ from the covariance of the gradient at the nearest of at most",
+  "rounded": 90.0
+ },
+ "evidence_bound_covariance_steps": {
+  "at": "at every step, the covariance of the gradient at the nearest of at most",
+  "rounded": 70.0
+ },
+ "evidence_bound_moment_rows": {
+  "at": "and the higher two from",
+  "rounded": 60000.0
+ },
+ "evidence_bound_solved_rows": {
+  "at": "it is solved for on",
+  "rounded": 20000.0
+ },
+ "evidence_shells": {
+  "at": "shells between $1$ and",
+  "outer_edge": 1.35
+ },
+ "momentum_forecast_loss": {
+  "at": "for muon on forest cover at $b = 512$,",
+  "rounded": 1989.0
+ },
+ "momentum_forecast_noise": {
+  "at": "steps, of which",
+  "rounded": 1070.0
+ },
+ "momentum_forecast_bias": {
+  "at": "are noise and",
+  "rounded": 919.0
+ }
+}

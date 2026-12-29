@@ -1,0 +1,10 @@
+# Settings of ruff for lint.yml. A notebook sets Matplotlib's backend before it imports pyplot, and it imports a module in
+# the cell that uses it, so an import can stand below other code (E402) and can repeat an earlier one (F811). A name that a
+# notebook imports and does not use is no error (F401). A script in reproduce/ sets the number of threads before it imports
+# NumPy (E402), and some scripts use the one-letter names l, I and O (E741), l for a bet, as the paper does with its script
+# ell. evidence_accounts.py keeps an unused import (F401): the stored results record the checksums of the evidence scripts, so
+# these scripts are not edited for style.
+[lint.per-file-ignores]
+"papers/*/notebooks/*" = ["E402", "F401", "F811"]
+"papers/*/reproduce/*" = ["E402", "E741"]
+"papers/*/reproduce/evidence_accounts.py" = ["F401"]

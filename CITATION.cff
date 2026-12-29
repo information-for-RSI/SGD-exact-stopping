@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "The author asks users of this software to cite it and the paper below. The paper is a manuscript with no arXiv identifier yet."
+title: "How much evidence does it take to stop SGD? Exact accounting for anytime-valid stopping rules: reproduction code"
+type: software
+authors:
+  - family-names: Balsubramani
+    given-names: Akshay
+repository-code: "https://github.com/information-for-RSI/SGD-exact-stopping"
+license: MIT
+keywords:
+  - stochastic gradient descent
+  - stopping rules
+  - anytime-valid inference
+  - confidence sequences
+  - e-values
+  - momentum
+  - Muon
+  - relative entropy
+preferred-citation:
+  type: unpublished
+  title: "How much evidence does it take to stop SGD? Exact accounting for anytime-valid stopping rules"
+  authors:
+    - family-names: Balsubramani
+      given-names: Akshay
+  year: 2026
+  notes: "Manuscript. It has no arXiv identifier yet."
+  url: "https://github.com/information-for-RSI/SGD-exact-stopping/blob/main/papers/sgd-exact-stopping/paper/sgd-exact-stopping.pdf"

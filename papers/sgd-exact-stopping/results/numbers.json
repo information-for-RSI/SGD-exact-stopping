@@ -1,0 +1,851 @@
+{
+ "support_vector_protocol": {
+  "at": [
+   "\\norm{x}^2$ with $\\mu =",
+   "and level $\\alpha ="
+  ],
+  "strong_convexity": 0.1,
+  "level": 0.01
+ },
+ "forest_cover_maximum_example_norm": {
+  "at": [
+   "maximum example norm is $m =",
+   "on the full pool and $m ="
+  ],
+  "full_pool": 13.927641419874822,
+  "subsample_pool": 10.71761441842636
+ },
+ "forest_cover_maximum_example_norm_all_columns": {
+  "at": "$m$ rises to",
+  "both_pools": 440.12727983827
+ },
+ "hinge_pool_duality_gaps": {
+  "at": "certified duality gaps lie between",
+  "smallest": 1.9281243268665094e-12,
+  "largest": 7.388867295787804e-12
+ },
+ "ridge_logistic_forest_cover_optimum": {
+  "at": "that norm is",
+  "final_gradient_norm": 1.0529630198285848e-15
+ },
+ "forest_cover_substitution_share": {
+  "at": [
+   "this substitution accounts for",
+   "envelope substitution accounts for",
+   "gap at the horizon, and between"
+  ],
+  "smallest": 0.898138636255488,
+  "largest": 0.9660762246614428
+ },
+ "forest_cover_certificate_over_realized_error": {
+  "at": "still ends a factor",
+  "smallest": 180.9161834180892,
+  "largest": 1102.2698746695107
+ },
+ "forest_cover_certificate_over_realized_error_by_run": {
+  "at": [
+   "distance to the optimizer, still ends",
+   "single-example gradients on a subsample"
+  ],
+  "b1024": 180.9161834180892,
+  "b256": 217.08556314044904,
+  "b1": 1102.2698746695107
+ },
+ "forest_cover_orders_below_worst_case": {
+  "at": [
+   "empirical-bernstein certificate ends",
+   "and $b = 1024$, and"
+  ],
+  "b1": 0.7467481920490173,
+  "b256": 2.315695050228007,
+  "b1024": 2.813996687263268
+ },
+ "forest_cover_substitution_share_by_arm": {
+  "at": "share of the certificate-to-truth gap is",
+  "b1": 0.9660762246614428,
+  "b256": 0.9030741197325789,
+  "b1024": 0.898138636255488
+ },
+ "forest_cover_boundary_share_by_arm": {
+  "at": "boundary's share is",
+  "b1": 0.011040141393604963,
+  "b256": 0.04736565084744422,
+  "b1024": 0.04660737380771545
+ },
+ "forest_cover_directional_share_by_arm": {
+  "at": "directional component's share is",
+  "b1": 0.02009152813866955,
+  "b256": 0.028605570789465642,
+  "b1024": 0.029260958724780597
+ },
+ "forest_cover_curvature_share_by_arm": {
+  "at": [
+   "curvature's share is",
+   "sizes and below"
+  ],
+  "b256": 0.020954658629604432,
+  "b1024": 0.02599303118082444,
+  "b1": 0.002792105806268791,
+  "b1_rounded_up": 0.01
+ },
+ "forest_cover_budgets": {
+  "at": [
+   "run uses",
+   "run ends at",
+   "$10^{5}$ gradient evaluations,",
+   "own budget:"
+  ],
+  "lookups_b1024": 10240000.0,
+  "lookups_b256": 5120000.0,
+  "b1_budget_over_source_budget": 0.01
+ },
+ "twelve_arms_substitution_share": {
+  "at": "it accounts for between",
+  "smallest": 0.810348907572266,
+  "largest": 0.986236475173878
+ },
+ "twelve_arms_directional_share": {
+  "at": "directional component stays below",
+  "largest": 0.05560380896796858
+ },
+ "separability_triplet": {
+  "at": "most separable pool is certified",
+  "averaged_side_least_over_most": 12.2417304718096
+ },
+ "forest_cover_all_columns_decomposition": {
+  "at": [
+   "certificate then ends",
+   "substitution then accounts for"
+  ],
+  "orders_below_worst_case_b1": 2.4117215916592705,
+  "orders_below_worst_case_b256": 4.431999665796147,
+  "orders_below_worst_case_b1024": 5.116757239442315,
+  "substitution_share_smallest": 0.9545878231859729,
+  "substitution_share_largest": 0.9893001075781849
+ },
+ "exact_sub_gaussian_ratio": {
+  "at": [
+   "of nine runs, and only",
+   "the exact certificate ends",
+   "exact sub-gaussian certificate ends"
+  ],
+  "smallest": 1.1422568656175143,
+  "largest": 1.1642653714914635
+ },
+ "exact_empirical_bernstein_ratio_all": {
+  "at": [
+   "empirical-bernstein boundary the exact certificate ends",
+   "empirical-bernstein boundary, the exact certificate ends"
+  ],
+  "smallest": 1.0948275912179417,
+  "largest": 7.568001960569992
+ },
+ "exact_sub_gaussian_ratio_forest_cover": {
+  "at": "sub-gaussian boundary ends",
+  "smallest": 1.1422568656175143,
+  "largest": 1.1494292905124683
+ },
+ "exact_sub_gaussian_bracket_width": {
+  "at": "less than",
+  "largest_over_upper_end": 0.006239987926317936,
+  "largest_over_upper_end_rounded_up": 0.01
+ },
+ "exact_sub_gaussian_ratio_ball_held": {
+  "at": [
+   "sub-gaussian boundary it ends",
+   "sub-gaussian boundary, it ends",
+   "exact certificate ends"
+  ],
+  "quadratic_b1": 3.425002310295382
+ },
+ "exact_empirical_bernstein_ratio_b256_and_above": {
+  "at": [
+   "certificate it ends",
+   "the exact certificate ends"
+  ],
+  "smallest": 1.0948275912179417,
+  "largest": 1.8002149291807354
+ },
+ "exact_empirical_bernstein_ratio_b1": {
+  "at": [
+   "and above, and",
+   "256$ and"
+  ],
+  "smallest": 2.104083093478831,
+  "largest": 7.568001960569992
+ },
+ "exact_empirical_bernstein_over_truth_forest_cover": {
+  "at": [
+   "and on forest cover still",
+   "exact empirical-bernstein certificate ends"
+  ],
+  "smallest": 135.9375178544025,
+  "largest": 262.64921764533307
+ },
+ "exact_sub_gaussian_over_truth_forest_cover": {
+  "at": "exact sub-gaussian certificate at least",
+  "smallest": 5272.449840416631,
+  "smallest_rounded_down": 5200.0
+ },
+ "exact_over_truth_all_runs": {
+  "at": "strongly convex runs, at least",
+  "smallest": 11.405042845073373,
+  "smallest_rounded_down": 11.0
+ },
+ "removable_sub_gaussian": {
+  "at": "removable part is",
+  "smallest": 0.12454017121675076,
+  "largest": 0.14108928729971068
+ },
+ "removable_sub_gaussian_synthetic": {
+  "at": "same boundary can remove",
+  "smallest": 0.1250998425462171,
+  "largest": 0.14108928729971068
+ },
+ "removable_sub_gaussian_ball_held": {
+  "at": "every step's test. There",
+  "quadratic_b1": 0.7080293940257935
+ },
+ "removable_empirical_bernstein_b256_and_above": {
+  "at": "removable part is",
+  "smallest": 0.08661417740892946,
+  "largest": 0.4445107726914071
+ },
+ "removable_empirical_bernstein_b1": {
+  "at": "and above and",
+  "smallest": 0.5247335986400478,
+  "largest": 0.8678647276771208
+ },
+ "removable_empirical_bernstein_forest_cover_larger_b": {
+  "at": "can remove at most",
+  "largest": 0.2796457157560032,
+  "largest_rounded_up": 0.28
+ },
+ "candidate_indexed_shell_over_exact": {
+  "at": [
+   "within",
+   "stands at most"
+  ],
+  "largest": 1.1745274748387977,
+  "largest_rounded_up": 1.18,
+  "largest_excess": 0.1745274748387977,
+  "largest_excess_rounded_up": 0.18
+ },
+ "candidate_indexed_below_exact_empirical_bernstein": {
+  "at": [
+   "the new certificate ends",
+   "of the supremum. it ends"
+  ],
+  "smallest": 3.5967776267723597,
+  "largest": 7.092386550618524
+ },
+ "averaged_side_substitution_share": {
+  "at": "accounts for at least",
+  "smallest": 0.980344786273538,
+  "smallest_rounded_down": 0.98
+ },
+ "stopping_counts_b256": {
+  "at": "counts measured here are",
+  "empirical_bernstein": 5365565.916676212,
+  "sub_gaussian": 269700930.83162475,
+  "worst_case": 1615387648.0
+ },
+ "stopping_counts_above_source": {
+  "at": "counts lie $4$ to",
+  "empirical_bernstein": 0.05207174836788475,
+  "sub_gaussian": 0.03731127242932586
+ },
+ "stopping_count_seed_spread": {
+  "at": "counts agree to within",
+  "empirical_bernstein": 0.0013707643444065276,
+  "empirical_bernstein_rounded_up": 0.002
+ },
+ "log_gap_shares": {
+  "at": [
+   "$b = 1024$ it lies within",
+   "$b = 1024$, it lies within",
+   "its margin of $0.025$, at"
+  ],
+  "largest_departure_b1_b1024": 0.0038058231805603304,
+  "median_b32": 0.40459026779130636
+ },
+ "log_gap_share_follow_up_b32": {
+  "at": "puts that share between",
+  "lowest": 0.38274937559473576,
+  "highest": 0.4613421836932026
+ },
+ "log_gap_share_follow_up_spread": {
+  "at": [
+   "certificate varies by",
+   "suboptimality by a factor"
+  ],
+  "averaged_certificate_spread": 0.002293146193082185,
+  "realized_suboptimality_factor": 6.526381760130467
+ },
+ "worst_case_all_columns": {
+  "at": [
+   "does not reproduce: at",
+   "still certifies a suboptimality of"
+  ],
+  "lookups_at_source_count": 1600000000.0,
+  "bound_at_source_count": 0.9560386903719479
+ },
+ "log_gap_shares_all_columns": {
+  "at": [
+   "then gives log-gap shares of",
+   "gives a log-gap share more than",
+   "gradient evaluations, each more than"
+  ],
+  "b1": 0.49461690402237735,
+  "b32": 0.5641493757741525,
+  "b1024": 0.6557909314144951,
+  "smallest_excess_over_source": 0.11779093141449504,
+  "smallest_excess_over_source_rounded_down": 0.11
+ },
+ "short_run_all_columns_b256": {
+  "at": [
+   "averaged-side empirical-bernstein certificate at",
+   "\\times10^{-3}$ after",
+   "stopping count then lies more than",
+   "$41$, against"
+  ],
+  "averaged_empirical_bernstein": 0.00508397023530206,
+  "lookups": 6144000.0,
+  "lookups_over_source_count": 0.20470588235294107,
+  "averaged_sub_gaussian": 41.351668359578916,
+  "averaged_sub_gaussian_source_preprocessing": 0.04227571068754619
+ },
+ "conservatism_relation_ratio": {
+  "at": [
+   "the ratio stays within",
+   "(shaded) it reaches",
+   "(shaded), it reaches"
+  ],
+  "quadratic_lowest_from_t40": 1.0140814475759201,
+  "quadratic_lowest_from_t40_rounded_down": 1.014,
+  "quadratic_highest_from_t40": 1.0270220629512514,
+  "quadratic_highest_from_t40_rounded_up": 1.028,
+  "quadratic_highest_before_t40": 1.0451363225944075,
+  "logistic_pool_lowest_from_t40": 1.0088903433614862,
+  "logistic_pool_lowest_from_t40_rounded_down": 1.008,
+  "logistic_pool_highest_from_t40": 1.0302127698566308,
+  "logistic_pool_highest_from_t40_rounded_up": 1.031,
+  "logistic_pool_highest_before_t40": 1.1325099044691813
+ },
+ "closure_with_measured_drift": {
+  "at": [
+   "omega)$ has median",
+   "interdecile range $[",
+   "drift itself spans"
+  ],
+  "quadratic_median": 0.9999975038059286,
+  "quadratic_decile_10": 0.9611387190968765,
+  "quadratic_decile_90": 1.0000061014817108,
+  "quadratic_drift_lowest": 0.5592411570328656,
+  "quadratic_drift_highest": 101.22970200304022,
+  "logistic_pool_median": 0.9999791881234205
+ },
+ "forecast_prefix_fractions": {
+  "at": [
+   "median error at the",
+   "half a decade at the",
+   "extrapolated from the",
+   "ahead on seven at the",
+   "ahead on two at the",
+   "$59$ runs at the"
+  ],
+  "ten_percent": 0.1,
+  "twenty_percent": 0.2
+ },
+ "forecast_all_runs": {
+  "at": [
+   "$10\\%$ prefix is",
+   "beats the extrapolation on",
+   "closure ratios all lie in $[",
+   "ranges from"
+  ],
+  "closure_median_error_ten": 0.4730215181325135,
+  "persistence_ahead_ten": 0.7966101694915254,
+  "in_sample_closure_lowest": 0.9951150881302536,
+  "in_sample_closure_lowest_rounded_down": 0.995,
+  "in_sample_closure_highest": 1.0001537283092226,
+  "in_sample_closure_highest_rounded_up": 1.001,
+  "drift_lowest": 0.29373539970698276,
+  "drift_highest": 177.3696967271475
+ },
+ "forecast_forest_cover_twenty": {
+  "at": "seven at the $20\\%$ prefix, with median error",
+  "closure_median_error": 0.09675053731012763,
+  "persistence_median_error": 0.10919801364817927
+ },
+ "forecast_forest_cover_twenty_all_columns": {
+  "at": "two at the $20\\%$ prefix, with median error",
+  "closure_median_error": 0.28931238445382285,
+  "persistence_median_error": 0.27602418038627596
+ },
+ "forecast_all_runs_all_columns": {
+  "at": "prefix is then",
+  "closure_median_error_ten": 0.50622817837919
+ },
+ "greedy_branch_point": {
+  "at": [
+   "sits a median factor of",
+   "fitted exponents of"
+  ],
+  "logistic_pool_balance_over_branch_point_median": 1.1735451991088315,
+  "logistic_pool_branch_point_decay": -1.0039232473510367,
+  "quadratic_balance_over_branch_point_median": 28.383998633457324,
+  "quadratic_branch_point_decay": -1.025277925291099
+ },
+ "greedy_grid_against_exact": {
+  "at": [
+   "grid minimizer lies within",
+   "median step and within",
+   "sits a median $10$ to"
+  ],
+  "largest_median_envelope_excess": 2.227234798664437e-05,
+  "largest_median_envelope_excess_rounded_up": 0.0001,
+  "largest_envelope_excess": 0.03955415490039653,
+  "logistic_pool_median_stepsize_shortfall": 0.09782147101866712,
+  "quadratic_median_stepsize_shortfall": 0.1189823611648888
+ },
+ "finer_evaluation_omission_cost": {
+  "at": "logistic pool, by at most",
+  "largest_relative_excess": 0.0013614748320962544,
+  "largest_relative_excess_rounded_up": 0.0014
+ },
+ "recipe_ridge_betting_against_print": {
+  "at": "betting envelope lie within",
+  "largest_departure_to_1e6": 0.07101060422584582,
+  "largest_departure_to_1e6_rounded_up": 0.08
+ },
+ "recipe_ridge_betting_against_print_1e7": {
+  "at": "four longer runs lies within",
+  "departure_at_1e7": 0.0038294601894162117,
+  "departure_at_1e7_rounded_up": 0.01
+ },
+ "recipe_ridge_table_against_print": {
+  "at": "envelope reproduces the printed values within",
+  "largest_departure": 0.07800462481977899,
+  "largest_departure_rounded_up": 0.08
+ },
+ "recipe_ridge_other_envelopes_against_print": {
+  "at": [
+   "reproduce the printed values within",
+   "fall up to"
+  ],
+  "largest_departure_sub_gamma": 0.07800462481977899,
+  "largest_shortfall_text_sums": 0.1755087471680309
+ },
+ "recipe_ridge_substitution_share": {
+  "at": [
+   "substitution component accounts for between",
+   "checkpoints lie between"
+  ],
+  "smallest": 0.7623382465348426,
+  "largest": 0.9745053440931186,
+  "smallest_construction_median": 0.877079189900268,
+  "largest_construction_median": 0.916135605932745
+ },
+ "recipe_ridge_zeta": {
+  "at": "$\\zeta$ of corollary",
+  "smallest": 0.6757920583240073,
+  "smallest_rounded_down": 0.67,
+  "largest": 1.1946079826427014
+ },
+ "td_mixture_constant": {
+  "at": [
+   "also under $g =",
+   "at least $1$. with $g =",
+   "mixture constant is",
+   "under $g ="
+  ],
+  "gradient_bound": 21.9
+ },
+ "td_betting_against_stitching_1e4": {
+  "at": [
+   "betting envelope lies",
+   "the recipe also states",
+   "also stated by the recipe",
+   "below in seed medians and $43$ to"
+  ],
+  "below_sub_gamma_stitching": 0.38982382860261733,
+  "below_running_maximum_stitching": 0.4555044815181576,
+  "below_running_maximum_lowest_seed": 0.4273277973323334,
+  "below_running_maximum_highest_seed": 0.5154035350814645
+ },
+ "td_constants": {
+  "at": [
+   "on td(0) $\\mu =",
+   "on td(0), $\\mu =",
+   "this value lies below"
+  ],
+  "strong_convexity": 0.003,
+  "smallest_eigenvalue": 0.003016871035202877
+ },
+ "candidate_ridge": {
+  "at": [
+   "seed-median factors are",
+   "four longer runs is",
+   "$z_{t+1}$, is"
+  ],
+  "betting_over_certificate_t1e3": 16.150648477429037,
+  "betting_over_certificate_t1e4": 12.191665941503617,
+  "betting_over_certificate_t1e5": 5.465214212043211,
+  "betting_over_certificate_t1e6": 5.1833594062053905,
+  "betting_over_certificate_t1e7": 5.621202348915634,
+  "certificate_over_realized_t1e6": 9.434048748091932
+ },
+ "candidate_td_unit_bound": {
+  "at": [
+   "$g = 1$ the seed-median factors are",
+   "$g = 1$, the seed-median factors are",
+   "seed median there is"
+  ],
+  "betting_over_certificate_t1e3": 3.1884608790011355,
+  "betting_over_certificate_t1e4": 3.011321850661701,
+  "betting_over_certificate_t1e5": 3.2626884476702065,
+  "betting_over_certificate_t1e6": 3.6958739708655917,
+  "certificate_t1e3": 9.238435049071423
+ },
+ "candidate_forest_cover": {
+  "at": [
+   "candidate-indexed certificate ends",
+   "on forest cover it ends",
+   "on forest cover, it ends",
+   "by gradient evaluations, it ends",
+   "with one test per minibatch, it ends",
+   "certificate at $b = 256$ and"
+  ],
+  "eb_over_certificate_smallest": 4.786870402730108,
+  "eb_over_certificate_largest": 29.764886049706742,
+  "betting_over_certificate_smallest": 6.505525459113438,
+  "betting_over_certificate_largest": 492.7521772436917,
+  "certificate_over_realized_smallest": 37.03255819050481,
+  "certificate_over_realized_largest": 40.307391985979706,
+  "steps_below_eb_b256": 0.11280931231953972,
+  "steps_over_eb_b1024": 5.36095679433707
+ },
+ "candidate_by_steps_forest_cover": {
+  "at": "reads the same means and ends",
+  "betting_over_certificate_smallest": 6.505525459113513,
+  "betting_over_certificate_largest": 19.201474284374633
+ },
+ "candidate_below_every_published_forest_cover": {
+  "at": [
+   "and at least",
+   "and ends at least"
+  ],
+  "smallest": 4.786870402730108,
+  "smallest_rounded_down": 4.7
+ },
+ "recipe_forest_cover_sub_gamma_excess": {
+  "at": [
+   "sub-gamma sums they are $1$ to",
+   "sub-gamma sums, they are $1$ to"
+  ],
+  "smallest": 0.012455465615990091,
+  "largest": 0.2211668463540295
+ },
+ "forest_cover_level_and_horizon": {
+  "at": [
+   "and middle and $\\alpha =",
+   "$1024$, at level $\\alpha =",
+   "forest-cover run has level $\\alpha =",
+   "$t = 10^{5}$,",
+   "$b = 256$ and $t ="
+  ],
+  "level": 0.01,
+  "horizon_b256": 20000.0
+ },
+ "candidate_five_optimizers": {
+  "at": [
+   "realized squared distance lies between",
+   "realized squared distance ends between",
+   "seeds of that ratio ends between"
+  ],
+  "ridge_smallest": 1.7018607061192905,
+  "ridge_largest": 7.5452369925537255,
+  "forest_cover_smallest": 8.521339356657602,
+  "forest_cover_largest": 33.01498528787796
+ },
+ "five_optimizers_steps_over_evaluations_spread": {
+  "at": "last column lies within",
+  "largest_departure_from_median": 0.043187228208183326,
+  "largest_departure_from_median_rounded_up": 0.05
+ },
+ "schedule_settings": {
+  "at": [
+   "the constant stepsizes",
+   "\\eta_{\\mathrm{cap}} ="
+  ],
+  "constant_small": 0.03,
+  "constant_large": 0.1,
+  "cap": 0.499
+ },
+ "synthetic_problem_settings": {
+  "at": "Both synthetic problems take $\\mu =",
+  "strong_convexity": 0.1,
+  "level": 0.01
+ },
+ "decomposition_horizons": {
+  "at": "1,32,256\\}$, over $",
+  "steps_at_minibatch_1": 120000.0,
+  "steps_at_minibatch_32": 40000.0,
+  "steps_at_minibatch_256": 12000.0
+ },
+ "schedule_quadratic_median_envelopes": {
+  "at": [
+   "median final certified envelope runs from",
+   "for the greedy rule to",
+   "square-root stepsize at"
+  ],
+  "greedy": 0.015488165171695361,
+  "constant_large": 104948.9319281459,
+  "square_root_stepsize": 300.1781650426587
+ },
+ "greedy_sweep_exponents": {
+  "at": [
+   "with fitted exponents between",
+   "that concentrate at"
+  ],
+  "lowest": -1.0156368209227837,
+  "highest": -0.9943802143479198,
+  "quadratic_median": -1.0156368209227837,
+  "logistic_pool_median": -0.9996093512434034
+ },
+ "greedy_scaled_stepsize_last_decade": {
+  "at": [
+   "stepsize $\\mu t\\eta_t$ lies between",
+   "on the quadratic, with median",
+   "pool it lies between",
+   "pool, it lies between"
+  ],
+  "quadratic_median": 0.991196345169026,
+  "quadratic_lowest": 0.8880703,
+  "quadratic_lowest_rounded_down": 0.88,
+  "quadratic_highest": 1.109514160913769,
+  "quadratic_highest_rounded_up": 1.11,
+  "logistic_pool_median": 0.8025675202132896,
+  "logistic_pool_lowest": 0.7032407,
+  "logistic_pool_lowest_rounded_down": 0.7,
+  "logistic_pool_highest": 0.998,
+  "logistic_pool_highest_rounded_up": 1.0
+ },
+ "schedule_final_substitution_share": {
+  "at": "substitution accounts for more than",
+  "smallest": 0.8385314515835597,
+  "smallest_rounded_down": 0.83
+ },
+ "greedy_certified_margins_sweep": {
+  "at": [
+   "seeds, $4$ to",
+   "and a factor",
+   "logistic pool it certifies"
+  ],
+  "quadratic_largest_margin_below_matched": 0.06414021572137696,
+  "quadratic_smallest_margin_below_matched": 0.03848187152778937,
+  "quadratic_classical_over_greedy": 2.372923548925764,
+  "logistic_pool_greedy_above_classical": 0.16804502988346748
+ },
+ "test_level": {
+  "at": "read at the",
+  "two_sided_level": 0.05
+ },
+ "fresh_seeds_quadratic": {
+  "at": [
+   "over $1/(\\mu t)$, is",
+   "on the quadratic, with"
+  ],
+  "geometric_mean_ratio": 0.9844796251573135,
+  "interval_level": 0.95,
+  "interval_lower": 0.9742319226417576,
+  "interval_upper": 0.9948351206987462
+ },
+ "fresh_seeds_logistic_pool": {
+  "at": [
+   "]$. it is",
+   "on the logistic pool, with"
+  ],
+  "geometric_mean_ratio": 0.9711742433042474,
+  "interval_level": 0.95,
+  "interval_lower": 0.9550830820436865,
+  "interval_upper": 0.9875365071270684
+ },
+ "fresh_seeds_synthetic_closeness": {
+  "at": "end within",
+  "largest_departure_from_one": 0.028825756695752602
+ },
+ "fresh_seeds_forest_cover": {
+  "at": "mean ratio of",
+  "geometric_mean_ratio": 0.9447802522094816,
+  "interval_level": 0.95,
+  "interval_lower": 0.9303246016576683,
+  "interval_upper": 0.9594605188066019
+ },
+ "fresh_seeds_every_problem": {
+  "at": "of $1/(\\mu t)$ lies within",
+  "largest_departure_from_one": 0.055219747790518414
+ },
+ "fresh_seeds_forest_cover_all_columns": {
+  "at": "$100$ seeds is",
+  "geometric_mean_ratio": 1.0158564629897309,
+  "interval_level": 0.95,
+  "interval_lower": 0.9950163318922555,
+  "interval_upper": 1.0371330804545549
+ },
+ "forest_cover_benchmark_exponents": {
+  "at": "rule's fitted decay exponents lie between",
+  "lowest": -1.0186759192746313,
+  "highest": -0.9943802143479196
+ },
+ "forest_cover_benchmark_certified": {
+  "at": [
+   "certifies a factor",
+   "log-ratio seed interval $[",
+   "range of the central",
+   "natural-log ratios. it certifies"
+  ],
+  "matched_over_greedy": 1.4255342543914142,
+  "log_ratio_against_matched_lower": -0.3605263391606246,
+  "log_ratio_against_matched_upper": -0.34813225540683257,
+  "central_level": 0.95,
+  "greedy_above_classical": 0.12921738888311496,
+  "log_ratio_against_classical_lower": 0.11588593481324876,
+  "log_ratio_against_classical_upper": 0.12747279722966523
+ },
+ "forest_cover_benchmark_realized": {
+  "at": "median per-seed ratios of",
+  "matched_over_classical": 1.7793634387334119,
+  "matched_over_greedy": 1.9743118961011166
+ },
+ "classical_family_separation": {
+  "at": [
+   "median per-seed factors of at most",
+   "in certificate and"
+  ],
+  "certificate": 2.372923548925764,
+  "realized_error": 1.9743118961011166
+ },
+ "finer_evaluation_per_seed_spread": {
+  "at": "side of one as its entry and within",
+  "largest_departure": 0.020355375361625683,
+  "largest_departure_rounded_up": 0.021
+ },
+ "finer_evaluation_forest_cover_realized": {
+  "at": [
+   "on forest cover it ends",
+   "on forest cover, it ends",
+   "below $1/(\\mu t)$ and"
+  ],
+  "below_classical": 0.14013561477313574,
+  "below_grid": 0.07096616735171501
+ },
+ "finer_evaluation_against_matched_realized": {
+  "at": "it ends between",
+  "smallest_drop": 0.2858433354245997,
+  "largest_drop": 0.5128598374341935
+ },
+ "grid_floor": {
+  "at": [
+   "its smallest stepsize",
+   "reach the grid's floor at median checkpoints"
+  ],
+  "scaled_floor_at_horizon": 0.998,
+  "quadratic_median_first_checkpoint_at_floor": 17797.0,
+  "logistic_pool_median_first_checkpoint_at_floor": 14093.0,
+  "forest_cover_median_first_checkpoint_at_floor": 14093.0
+ },
+ "floor_extended_grid": {
+  "at": [
+   "changes the final certificate by at most",
+   "raises the certificate on every seed, by",
+   "realized error there by"
+  ],
+  "largest_certificate_change": 0.010725185243071866,
+  "forest_cover_certificate_raise": 0.010010517205922609,
+  "forest_cover_realized_drop": 0.06672767065794549
+ },
+ "greedy_exponents_every_evaluation": {
+  "at": [
+   "its fitted decay exponents lie between",
+   "evaluation the fitted decay exponents lie between",
+   "evaluation, the fitted decay exponents lie between",
+   "decay exponents of the greedy rule lie between"
+  ],
+  "lowest_but_two": -1.0564666384324601,
+  "highest_but_two": -0.9366682781540442
+ },
+ "floor_extended_grid_exponents": {
+  "at": [
+   "on the floor-extended grid,",
+   "other $58$ runs lie between",
+   "each fit reads"
+  ],
+  "second_highest": -0.9032648470547414,
+  "highest": -0.8422229226995651,
+  "others_lowest": -1.0564666384324601,
+  "others_highest": -0.9982763026213053,
+  "refit_without_outlier_0": -1.0412947650608997,
+  "outlier_factor_below_classical_0": 46.21468167475643,
+  "refit_without_outlier_1": -1.0427790272658606,
+  "outlier_factor_below_classical_1": 198.14155065816598
+ },
+ "finer_evaluation_forest_cover_all_columns": {
+  "at": [
+   "in realized error and",
+   "final certificate is then",
+   "grid rule's on every seed, by",
+   "exponent then lies between"
+  ],
+  "realized_finer_over_classical": 1.003312982870791,
+  "realized_below_grid": 0.04290922023628729,
+  "certificate_below_grid": 0.0892407563352795,
+  "extended_certificate_below_grid": 0.006124168224260651,
+  "exponent_lowest": -1.0753637151930058,
+  "exponent_highest": -0.9920193139043104
+ },
+ "terminal_recovery_maximum": {
+  "at": "checkpoints is",
+  "largest_observable": 0.04446643140511731
+ },
+ "terminal_recovery": {
+  "at": [
+   "worth at most",
+   "recovery returns at most"
+  ],
+  "largest_observable": 0.04446643140511731,
+  "largest_observable_rounded_up": 0.045
+ },
+ "terminal_recovery_ceiling": {
+  "at": "never reaches",
+  "largest_observable": 0.04446643140511731,
+  "largest_observable_rounded_up": 0.05
+ },
+ "terminal_recovery_sub_gaussian": {
+  "at": "never recovers more than",
+  "largest": 0.0032848088926604535
+ },
+ "terminal_recovery_oracle": {
+  "at": [
+   "worth up to",
+   "to as much as",
+   "recorded checkpoints and",
+   "observable certificates and at most",
+   "reaches no more than"
+  ],
+  "largest": 0.17992117587511994,
+  "largest_at_horizon_logistic_pool": 0.11940022085480068,
+  "largest_other_problems": 0.022289600529938815,
+  "largest_other_problems_rounded_up": 0.023
+ },
+ "terminal_recovery_lower_bound": {
+  "at": [
+   "true distance are",
+   "logistic pool against"
+  ],
+  "logistic_pool": 0.9511736222527534,
+  "quadratic": 0.019730759148902766,
+  "forest_cover": 0.2675763998019308
+ }
+}

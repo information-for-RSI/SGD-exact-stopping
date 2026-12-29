@@ -1,0 +1,46 @@
+{
+ "substrate": "logistic",
+ "n_states": 19996,
+ "n_hyp": 19996,
+ "first_hyp_step": 5,
+ "fail": [],
+ "kinds": {
+  "branch": 19978,
+  "clock_jump": 18
+ },
+ "fourcand_gap_gt_1e7": 18,
+ "fourcand_gap_max": 0.0015164616197463452,
+ "n_pieces_median": 54.0,
+ "exact_vs_dense_rel_max": 0.0,
+ "n_pieces_max": 56,
+ "wall_s": 42.074979066848755,
+ "n_fail": 0,
+ "root_over_br": {
+  "min": 1.255489951813931,
+  "median": 1.5254397877133674,
+  "max": Infinity,
+  "n_le_1": 0,
+  "n_inf": 15
+ },
+ "radE_over_br": {
+  "min": 0.9382597854342019,
+  "median": 1.1735451991088315,
+  "max": 9.830753082760058
+ },
+ "grid_gap": {
+  "max": 0.03955415490039653,
+  "median": 7.6217419290212395e-06,
+  "p90": 4.76024644067826e-05,
+  "n_gt_1e3": 150,
+  "n_gt_1e2": 15
+ },
+ "grid_ratio": {
+  "min": 0.5352023532393418,
+  "median": 0.9021785289813329,
+  "max": 24.08357765145087,
+  "frac_above": 0.123124624924985
+ },
+ "late_slope_eta_br": -1.0039232473510367,
+ "late_slope_eta_exact": -1.0025472909497026,
+ "mu_T_eta_exact_final": 0.9979277833837973
+}

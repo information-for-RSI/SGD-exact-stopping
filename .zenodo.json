@@ -1,0 +1,21 @@
+{
+  "title": "How much evidence does it take to stop SGD? Exact accounting for anytime-valid stopping rules: reproduction code",
+  "upload_type": "software",
+  "description": "The paper \"How much evidence does it take to stop SGD? Exact accounting for anytime-valid stopping rules\", its PDF and its reproduction code. The paper has no arXiv identifier yet. It counts the evidence, in nats, that is taken by a certified stop of stochastic gradient descent, and splits the gap between a certificate and the truth by an exact identity. It gives a new certificate for strongly convex objectives whose sampled gradients are bounded and unbiased, and the smallest bound allowed by the inequalities behind a published one, for SGD, momentum methods and Muon. The notebooks in papers/sgd-exact-stopping regenerate the paper's computed figures, its results tables and most of its reported numbers on a CPU, reading only stored results. The code is under the MIT license. That license does not cover the PDF under papers/*/paper/, which stays the author's copyright.",
+  "creators": [
+    {
+      "name": "Balsubramani, Akshay"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "stochastic gradient descent",
+    "stopping rules",
+    "anytime-valid inference",
+    "confidence sequences",
+    "e-values",
+    "momentum",
+    "Muon",
+    "relative entropy"
+  ]
+}

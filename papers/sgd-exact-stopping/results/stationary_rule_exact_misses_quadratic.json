@@ -1,0 +1,7 @@
+{
+ "substrate": "quad",
+ "n_examined": 19996,
+ "n_misses": 0,
+ "max_rel_excess": 0.0,
+ "misses": []
+}

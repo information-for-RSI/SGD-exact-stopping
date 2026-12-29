@@ -1,0 +1,11 @@
+# Everything the notebooks need. This is a clone-and-run reproduction folder,
+# not a library, so it ships requirements.txt and no pyproject.toml.
+#
+# Pinned to the versions of the notebook runner (Linux, Python 3.12).
+# On Python 3.10, which numpy 2.4 and scipy 1.17 do not support:
+numpy==2.2.6; python_version < "3.11"
+scipy==1.15.3; python_version < "3.11"
+# On Python 3.11 to 3.14:
+numpy==2.4.4; python_version >= "3.11"
+scipy==1.17.1; python_version >= "3.11"
+matplotlib==3.10.9

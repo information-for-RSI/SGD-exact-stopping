@@ -1,0 +1,158 @@
+{
+ "momentum_published_muon_forest_cover": {
+  "at": [
+   "the published certificate ends",
+   "above the truth at $b = 512$ and"
+  ],
+  "b512": 13.275153871745939,
+  "b64": 15.741040561414614
+ },
+ "momentum_ball_muon_forest_cover": {
+  "at": "the ball certificate ends",
+  "b512": 8.816440050304369,
+  "b64": 13.62914703301604
+ },
+ "momentum_exact_muon_forest_cover": {
+  "at": [
+   "the exact momentum certificate ends",
+   "the smallest bound ends",
+   "the inequalities behind it ends",
+   "where one ball gives",
+   "above the truth at $b = 512$ and"
+  ],
+  "b512_lower": 5.116339131292904,
+  "b512_upper": 5.326840351495721,
+  "b64_lower": 4.88854367290516,
+  "b64_upper": 5.122080998274525
+ },
+ "momentum_published_over_exact_muon": {
+  "at": [
+   "for muon it ends",
+   "both minibatch sizes, the exact momentum certificate lies"
+  ],
+  "smallest": 2.4925376084261903,
+  "largest": 5.300125957715748
+ },
+ "momentum_exact_muon": {
+  "at": [
+   "below the published bound and",
+   "times below the published certificate and"
+  ],
+  "smallest": 2.8299733522361272,
+  "largest": 5.36364789796254
+ },
+ "momentum_published_all": {
+  "at": "the published certificate ends between",
+  "smallest": 3.5425037359731117,
+  "largest": 52.08390215248774
+ },
+ "momentum_exact_all": {
+  "at": "exact momentum certificate between",
+  "smallest": 1.9569312316053789,
+  "largest": 8.402524070858586
+ },
+ "momentum_removable_all": {
+  "at": [
+   "runs at least",
+   "runs, at least"
+  ],
+  "smallest": 0.41949309628231235,
+  "smallest_rounded_down": 0.41
+ },
+ "momentum_bias_share_of_radius": {
+  "at": "worst-case bias makes up between",
+  "smallest": 0.5637821550165005,
+  "largest": 0.99246917954648
+ },
+ "momentum_bias_share_muon": {
+  "at": "this worst case is",
+  "smallest": 0.2626958673322922,
+  "largest": 0.9161013085176771
+ },
+ "momentum_jensen_share_muon_forest_cover": {
+  "at": "the jensen term is",
+  "b512": 0.5427818108395663,
+  "b64": 0.2708726897009771
+ },
+ "momentum_bias_share_muon_forest_cover": {
+  "at": "and the worst-case bias is",
+  "b512": 0.2742828945489496,
+  "b64": 0.6601256309826541
+ },
+ "momentum_boundary_share": {
+  "at": "boundary component is at most",
+  "largest": 0.0959891909104853,
+  "largest_rounded_up": 0.1
+ },
+ "momentum_bracket_width": {
+  "at": [
+   "the bracket is at most",
+   "a bracket at most"
+  ],
+  "largest": 0.07155630449301684,
+  "largest_rounded_up": 0.08
+ },
+ "momentum_five_ball_gain": {
+  "at": "lower the ball certificate by",
+  "smallest": 0.13675802630376405,
+  "largest": 0.20516465184104715
+ },
+ "momentum_five_ball_muon_forest_cover": {
+  "at": [
+   "it then ends",
+   "above the truth at $b = 512$ and"
+  ],
+  "b512": 7.009760372936016,
+  "b64": 10.882585330122147
+ },
+ "momentum_five_exact_muon_forest_cover": {
+  "at": "certificate with the five balls ends",
+  "b512_lower": 4.2785233817041775,
+  "b512_upper": 4.456534363189315
+ },
+ "momentum_five_allowed_muon": {
+  "at": "still allow an average norm at least",
+  "smallest": 2.576683262149375,
+  "smallest_rounded_down": 2.5
+ },
+ "momentum_five_ball_short_run": {
+  "at": "the ball certificate ends between",
+  "lower_by": 0.11701952665800291,
+  "higher_by": 0.0516305418789883
+ },
+ "momentum_level": {
+  "at": "at level $\\alpha =",
+  "level": 0.05
+ },
+ "momentum_weights": {
+  "at": [
+   "the weights are",
+   "with $\\tau ="
+  ],
+  "first": 0.1,
+  "tau": 8.76
+ },
+ "momentum_stepsizes": {
+  "at": [
+   "the stepsizes are",
+   "both forms of muon and"
+  ],
+  "muon": 0.1,
+  "others": 0.1
+ },
+ "momentum_newton_schulz": {
+  "at": "with the coefficients",
+  "coefficient_1": 3.4445,
+  "coefficient_2": -4.775,
+  "coefficient_3": 2.0315
+ },
+ "momentum_example_norm_bound": {
+  "at": "on forest cover and $b =",
+  "synthetic": 4.269786262629878
+ },
+ "momentum_operator_norm": {
+  "at": "largest operator norm is below",
+  "largest": 1.0429104865902097,
+  "largest_rounded_up": 1.05
+ }
+}

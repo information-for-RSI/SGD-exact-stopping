@@ -1,0 +1,27 @@
+# Spelling check (typos). Generated files and data files are skipped: the executed notebooks, the record
+# of each run, the stored results and the written tables. The words below are short names of variables, columns and
+# keys in the scripts and notebooks, two names of Matplotlib (setp, and the keyword whis of boxplot), part of SciPy's ttest_1samp,
+# and vermillion, a color of the palette.
+[files]
+extend-exclude = [
+  "*.ipynb",
+  "*.pdf",
+  "*.png",
+  "*.gz",
+  "OUTPUTS.json",
+  "papers/*/results/",
+  "papers/*/tables/",
+]
+
+[default.extend-words]
+gam = "gam"
+nd = "nd"
+ot = "ot"
+ser = "ser"
+setp = "setp"
+thr = "thr"
+tke = "tke"
+ttest = "ttest"
+vermillion = "vermillion"
+whis = "whis"
+wil = "wil"

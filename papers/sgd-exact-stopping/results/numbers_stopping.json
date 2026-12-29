@@ -1,0 +1,127 @@
+{
+ "stopping_sgd_source_test_published": {
+  "at": "certificates stop sgd after",
+  "worst_case": 1615387648.0,
+  "sub_gaussian": 269701120.0,
+  "empirical_bernstein": 5362176.0
+ },
+ "stopping_sgd_source_test_ours": {
+  "at": "stops it after",
+  "evaluations": 662784.0
+ },
+ "stopping_sgd_source_test_gain": {
+  "at": [
+   "stop sgd",
+   "stops sgd",
+   "a gain of"
+  ],
+  "time": 8.090382387022016,
+  "width": 8.684098547150313
+ },
+ "stopping_sgd_source_test_minibatch": {
+  "at": "gain in time at this tolerance is",
+  "b32": 11.391895452389734,
+  "b1024": 6.102722772277228
+ },
+ "stopping_sgd_source_test_single": {
+  "at": "while the new one stops after",
+  "evaluations": 605319.0
+ },
+ "stopping_sgd_distance_gain": {
+  "at": "candidate-indexed certificate gains",
+  "time": 5.248908296943231,
+  "width": 2.2996649747154856
+ },
+ "stopping_muon_test_published": {
+  "at": "published certificate stops muon after",
+  "median_step_rounded_up": 21363.0
+ },
+ "stopping_muon_test_ball": {
+  "at": "the ball certificate after",
+  "median_step_rounded_up": 6487.0
+ },
+ "stopping_muon_test_exact": {
+  "at": "exact momentum certificate after",
+  "median_step_rounded_up": 4078.0
+ },
+ "stopping_muon_test_gain": {
+  "at": [
+   "gains of",
+   "become gains of",
+   "bound stops muon",
+   "a gain of",
+   "for muon, a bound"
+  ],
+  "ball_width": 1.2897687196321075,
+  "ball_time": 3.2931753055740662,
+  "exact_width": 2.298337619894345,
+  "exact_time": 5.238474742520843
+ },
+ "stopping_muon_caption": {
+  "at": "and muon",
+  "forest_cover": 4.985664335664335,
+  "synthetic": 5.238474742520843
+ },
+ "stopping_muon_over_truth": {
+  "at": "meets the tolerance",
+  "median": 2.779824059239213
+ },
+ "stopping_muon_strictest": {
+  "at": [
+   "certificate stops muon",
+   "minibatch sizes, from gains of"
+  ],
+  "smallest_time": 7.56710413248965,
+  "largest_time": 14.754237288135592,
+  "smallest_width": 2.4878328802379768,
+  "largest_width": 3.1815453069663766
+ },
+ "stopping_muon_noisy": {
+  "at": "momentum certificate reaches",
+  "median_step_at_0.2": 2093.0,
+  "median_step_at_0.05": 71173.0
+ },
+ "stopping_rate": {
+  "at": "$p$ is at most",
+  "largest": 0.8087626291621327,
+  "largest_rounded_up": 0.81
+ },
+ "stopping_tolerances": {
+  "at": [
+   "a tolerance of",
+   "at every tolerance up to",
+   "it stays above",
+   "momentum certificate reaches",
+   "steps and"
+  ],
+  "tolerance_0.001": 0.001,
+  "tolerance_0.1": 0.1,
+  "tolerance_1": 1.0,
+  "tolerance_0.2": 0.2,
+  "tolerance_0.05": 0.05
+ },
+ "stopping_grids": {
+  "at": "at steps",
+  "exact_momentum_spacing": 0.1,
+  "candidate_indexed_spacing": 0.002
+ },
+ "stopping_exact_cost": {
+  "at": "together cost at most",
+  "sum_over_last": 11.0
+ },
+ "stopping_protocol": {
+  "at": [
+   "gradient evaluations",
+   "and one run at $b = 256$ for",
+   "computed alone, to",
+   "every step up to",
+   "after at least",
+   "seeds at each of"
+  ],
+  "evaluations": 10000000.0,
+  "long_run": 320000000.0,
+  "worst_case_run": 2000000000.0,
+  "every_step_to": 500.0,
+  "first_steps_left_out": 50.0
+ }
+}

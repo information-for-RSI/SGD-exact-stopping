@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below. The paper is a white paper with no arXiv identifier yet."
+title: "How much evidence does it take to stop SGD? Exact accounting for anytime-valid stopping rules (reproduction code)"
+type: software
+authors:
+  - family-names: Balsubramani
+    given-names: Akshay
+license: MIT
+repository-code: "https://github.com/information-for-RSI/SGD-exact-stopping/tree/main/papers/sgd-exact-stopping"
+preferred-citation:
+  type: unpublished
+  title: "How much evidence does it take to stop SGD? Exact accounting for anytime-valid stopping rules"
+  authors:
+    - family-names: Balsubramani
+      given-names: Akshay
+  year: 2026
+  notes: "White paper. It has no arXiv identifier yet."
+  url: "https://github.com/information-for-RSI/SGD-exact-stopping/blob/main/papers/sgd-exact-stopping/paper/sgd-exact-stopping.pdf"
+  filename: paper/sgd-exact-stopping.pdf

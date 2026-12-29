@@ -1,0 +1,32 @@
+{
+  "abstract": "Stochastic gradient descent can stop once a certificate, an error bound computed from the run alone, is small enough. Published certificates make such trajectory-adaptive stopping rules valid at every step at once, but they end well above the true error and so stop runs late. We count the evidence taken by a stop. For strongly convex objectives with bounded gradients, a rule that is valid at level $\\alpha$ and uses strong convexity at one query at a time needs on average at least $\\log(1/\\alpha)$ nats to rule out a given wrong optimum on every run, $4.6$ at $\\alpha = 0.01$. On forest cover at minibatch size $256$, for wrong optima $0.15$ to $0.5$ away in the two noisiest directions, the best published certificate takes $153$ to $184$ nats, and a new one, which tests every possible optimum on each sampled gradient, takes $21$ to $27$. For these objectives, and for momentum methods and Muon on smooth ones, an exact identity splits the gap between certificate and truth, even for biased gradients. Where the truth is known, SGD's gap comes mostly from the certificate's earlier bounds, and Muon's from a worst case over the momentum's bias and a root mean square in place of an average. We also compute the smallest bound allowed by the inequalities behind a certificate. At the tolerances of published stopping tests, the new test applied to the suboptimality stops SGD eight times earlier than the best published rule, and this smallest bound stops Muon five times earlier.",
+  "authors": [
+    "Akshay Balsubramani"
+  ],
+  "built": "2026-12-29T21:41:57Z",
+  "content_sha": "sha256:8c0860764408643759abdf05424f93862cae802275324b78ff3b23dcc7f7f5d2",
+  "figures": {
+    "figures/certificate-covertype-schedule-benchmark.pdf": "db80568b026913515c3b982cff24d9e8d04988a2e82cea7e3032c2dfeba51eb4",
+    "figures/certificate-covertype.pdf": "e395ad966495618f1a9b0ff0374d547f37f4f34a9d61cb66f737aa6fa329f4fd",
+    "figures/certificate-evidence.pdf": "88f8b66d6fe095915ea85f450d231a4d0ddd8a2ce55ac354aa04a2b59850459a",
+    "figures/certificate-exact.pdf": "622ef4ea2dca37fc4639bb08722519ec37e921b882708f5be893665db149ff4c",
+    "figures/certificate-momentum.pdf": "6e08b7a5ab43095668c6e850bb7f6eb225e38ae469c28ed251f22d23eb0b8d56",
+    "figures/certificate-recipe-envelopes.pdf": "46d9da11ea5462a7d3b700b26e297f2779c6bf268e8e493dee32200fa8e5ecf3",
+    "figures/certificate-schedule-seeds.pdf": "eafb0801ca77a9603972493860877c204db82f435584a946e47bb1db40b3a7c1",
+    "figures/certificate-schedules.pdf": "5435fd5ebf63602e4b77a87338588502d9eb0c26ce20340550111801b95f9fb8",
+    "figures/certificate-self-inflation.pdf": "dd5a1e76357bda2d611c15c60c5ce0cb99f483b30c5749e7fe37ff40a3cedd04",
+    "figures/certificate-separability.pdf": "a8b714add9d4877de55839706510e8022cfe7779548b397a67886b1b210ebd59",
+    "figures/certificate-slack-nats.pdf": "8dc7268d897c684f7cfee29f72c423a164319e28ece216068747a603dade8797",
+    "figures/certificate-stopping-all.pdf": "5fee1dea8502c4cb0f237e18ea4babed3d89d6ec713fea4028fc5bc635120762",
+    "figures/certificate-stopping.pdf": "3b156fb8ca30e0387e6e93f0dfd350d23ffa6570b9fb1cd1145c6ae3f66dc40f",
+    "figures/certificate-terminal-recovery.pdf": "974dfd76bff5ed2fdcc316d5046127d00f1fb40c0158dfe29d80e93ed09ee483"
+  },
+  "pdf_bytes": 994785,
+  "pdf_sha256": "38958ad564ee1bf180f0c400af724fef758ac97944033d85e6111516554c0361",
+  "schema": 1,
+  "source": "manuscript",
+  "source_fingerprint": "62f7fa4aa6c08781a6d4e127c09f616f63ec0f2a1111da32c45d048dd4cbdb11",
+  "source_sha256": "6b04809b8ae0bdfe944a82b091543e9fc2d0d191cba26e5e60b31b0eb36c2851",
+  "title": "How much evidence does it take to stop SGD? Exact accounting for anytime-valid stopping rules",
+  "version": "v6"
+}
